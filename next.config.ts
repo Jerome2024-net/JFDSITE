@@ -16,6 +16,9 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       // Photographies officielles publiées par l'Assemblée nationale du Bénin (utilisation autorisée).
       { protocol: "https", hostname: "assemblee-nationale.bj", pathname: "/wp-content/uploads/**" },
+      // Couvertures d'ouvrages publiées par le libraire LGDJ et par OHADA.com.
+      { protocol: "https", hostname: "www.lgdj.fr", pathname: "/**" },
+      { protocol: "https", hostname: "www.ohada.com", pathname: "/uploads/actualite/**" },
       ...(supabaseHost ? [{ protocol: "https" as const, hostname: supabaseHost, pathname: "/storage/v1/object/public/**" }] : []),
     ],
   },
