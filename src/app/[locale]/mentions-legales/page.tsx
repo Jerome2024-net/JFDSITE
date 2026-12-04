@@ -1,0 +1,30 @@
+import type { Metadata } from "next";
+import { setRequestLocale } from "next-intl/server";
+import { pageMetadata } from "@/lib/seo";
+import { LegalPage } from "@/components/site/LegalPage";
+
+const TODO_FR = "[À compléter par l'équipe avant la mise en ligne]";
+const TODO_EN = "[To be completed by the team before launch]";
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  return pageMetadata({ locale, path: "/mentions-legales", title: locale === "fr" ? "Mentions légales" : "Legal notice", description: locale === "fr" ? "Mentions légales du site." : "Legal notice for this website." });
+}
+
+export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const fr = locale === "fr";
+  const todo = fr ? TODO_FR : TODO_EN;
+  return (
+    <LegalPage
+      title={fr ? "Mentions légales" : "Legal notice"}
+      sections={[
+        { h: fr ? "Éditeur du site" : "Publisher", p: [fr ? `Responsable de la publication : ${todo}` : `Publication director: ${todo}`, fr ? `Adresse de contact : ${todo}` : `Contact address: ${todo}`] },
+        { h: fr ? "Hébergement" : "Hosting", p: [fr ? `Hébergeur de l'application : ${todo} (par exemple Vercel Inc.). Base de données et médias : Supabase.` : `Application host: ${todo} (for example Vercel Inc.). Database and media: Supabase.`] },
+        { h: fr ? "Propriété intellectuelle" : "Intellectual property", p: [fr ? "Les textes, photographies et éléments graphiques de ce site sont protégés. Toute reproduction sans autorisation préalable est interdite, sauf mention contraire." : "Texts, photographs and graphic elements on this site are protected. Any reproduction without prior authorisation is prohibited unless stated otherwise.", fr ? "Portrait : TchibozoAvocat, Wikimedia Commons, licence Creative Commons CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)." : "Portrait: TchibozoAvocat, Wikimedia Commons, Creative Commons CC BY-SA 4.0 licence (https://creativecommons.org/licenses/by-sa/4.0/)."] },
+        { h: fr ? "Sources" : "Sources", p: [fr ? "Les informations biographiques proviennent de sources publiques citées sur chaque page. Signalez toute erreur via le formulaire de contact." : "Biographical information comes from public sources cited on each page. Please report any error through the contact form."] },
+      ]}
+    />
+  );
+}

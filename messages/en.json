@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "siteName": "Joseph Djogbénou",
+    "title": "Joseph Djogbénou · Professor, jurist, statesman",
+    "description": "Personal website of Professor Joseph Djogbénou, Beninese jurist, academic and statesman: career, news, publications and gallery."
+  },
+  "nav": {
+    "home": "Home",
+    "parcours": "Career",
+    "actualites": "News",
+    "publications": "Publications",
+    "galerie": "Gallery",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "language": "Language",
+    "switchTo": "Version française"
+  },
+  "common": {
+    "readMore": "Read more",
+    "source": "Source",
+    "photoToProvide": "Photograph to be provided",
+    "placeholderNote": "Reserved space, to be replaced with an authentic, authorised image.",
+    "credit": "Credit",
+    "back": "Back",
+    "draftNotice": "Working version. Content under review; not an official website at this stage."
+  },
+  "home": {
+    "eyebrow": "Professor · Jurist · Statesman",
+    "tagline": "A career devoted to law, knowledge and institutions.",
+    "ctaPrimary": "Discover his career",
+    "ctaSecondary": "Latest news",
+    "presentationTitle": "Law as a vocation",
+    "more": "Learn more",
+    "newsTitle": "News",
+    "allNews": "All news",
+    "pubTitle": "Publications",
+    "pubIntro": "Books, scholarly contributions and speeches.",
+    "allPubs": "Explore publications",
+    "galleryTitle": "Gallery",
+    "allGallery": "View the gallery",
+    "portraitAlt": "Portrait of Joseph Djogbénou",
+    "presentationEyebrow": "About"
+  },
+  "parcours": {
+    "title": "Career",
+    "intro": "Academic, lawyer, then head of the Republic's highest institutions: three dimensions of a single commitment.",
+    "academique": "Academic career",
+    "juridique": "Professional and legal career",
+    "institutionnel": "Institutional career",
+    "chronology": "Timeline",
+    "sourcesNote": "Each milestone links to its public source. Information is being reviewed by the team."
+  },
+  "news": {
+    "title": "News",
+    "intro": "Public activities, lectures, meetings and speeches.",
+    "featured": "Featured",
+    "all": "All",
+    "categories": {
+      "institution": "Institution",
+      "conference": "Lectures",
+      "rencontre": "Meetings",
+      "intervention": "Speeches"
+    },
+    "empty": "No news in this category yet.",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page {page} of {total}",
+    "share": "Share",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "originalSource": "Read the original source",
+    "related": "More news",
+    "readMoreLabel": "Read"
+  },
+  "publications": {
+    "title": "Publications",
+    "intro": "A selection of books, scholarly contributions and speeches.",
+    "ouvrage": "Books",
+    "article": "Articles and scholarly contributions",
+    "discours": "Speeches and lectures",
+    "consult": "View",
+    "empty": "Publications coming soon.",
+    "coverToProvide": "Cover to be provided"
+  },
+  "gallery": {
+    "title": "Gallery",
+    "intro": "Photographs and videos of his career and public activities.",
+    "all": "All albums",
+    "open": "Enlarge",
+    "close": "Close",
+    "prev": "Previous image",
+    "next": "Next image",
+    "counter": "{current} of {total}"
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "For interview requests, invitations or institutional enquiries, please use this form. Every message is read by the team.",
+    "name": "Full name",
+    "email": "Email address",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send message",
+    "sending": "Sending…",
+    "success": "Thank you, your message has been sent. The team will reply as soon as possible.",
+    "error": "Sending failed. Please check the fields and try again.",
+    "rate": "Too many messages in a short time. Please try again in a few minutes.",
+    "privacy": "Your data is used only to reply to your message. See the privacy policy.",
+    "required": "Required field",
+    "invalidEmail": "Invalid email address"
+  },
+  "footer": {
+    "legal": "Legal notice",
+    "privacy": "Privacy policy",
+    "social": "Social media",
+    "socialPending": "Official accounts to be confirmed",
+    "rights": "All rights reserved.",
+    "photoCredit": "Portrait: TchibozoAvocat, Wikimedia Commons, CC BY-SA 4.0 licence."
+  },
+  "legal": {
+    "title": "Legal notice",
+    "privacyTitle": "Privacy policy"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The page you requested does not exist or has moved.",
+    "home": "Back to home"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "siteName": "Joseph Djogbénou",
+    "title": "Joseph Djogbénou · Professeur, juriste, homme d'État",
+    "description": "Site personnel du Professeur Joseph Djogbénou, juriste, universitaire et homme d'État béninois : parcours, actualités, publications et galerie."
+  },
+  "nav": {
+    "home": "Accueil",
+    "parcours": "Parcours",
+    "actualites": "Actualités",
+    "publications": "Publications",
+    "galerie": "Galerie",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Fermer",
+    "skip": "Aller au contenu",
+    "language": "Langue",
+    "switchTo": "English version"
+  },
+  "common": {
+    "readMore": "Lire la suite",
+    "source": "Source",
+    "photoToProvide": "Photographie à fournir",
+    "placeholderNote": "Emplacement réservé, à remplacer par une image authentique et autorisée.",
+    "credit": "Crédit",
+    "back": "Retour",
+    "draftNotice": "Version de travail. Contenus en cours de validation, site non officiel à ce stade."
+  },
+  "home": {
+    "eyebrow": "Professeur · Juriste · Homme d'État",
+    "tagline": "Un parcours au service du droit, du savoir et des institutions.",
+    "ctaPrimary": "Découvrir son parcours",
+    "ctaSecondary": "Dernières actualités",
+    "presentationTitle": "Le droit comme vocation",
+    "more": "En savoir plus",
+    "newsTitle": "Actualités",
+    "allNews": "Toutes les actualités",
+    "pubTitle": "Publications",
+    "pubIntro": "Ouvrages, contributions scientifiques et discours.",
+    "allPubs": "Découvrir les publications",
+    "galleryTitle": "Galerie",
+    "allGallery": "Voir la galerie",
+    "portraitAlt": "Portrait de Joseph Djogbénou",
+    "presentationEyebrow": "Présentation"
+  },
+  "parcours": {
+    "title": "Parcours",
+    "intro": "Universitaire, avocat puis responsable des plus hautes institutions de la République : trois dimensions d'un même engagement.",
+    "academique": "Parcours académique",
+    "juridique": "Parcours professionnel et juridique",
+    "institutionnel": "Parcours institutionnel",
+    "chronology": "Chronologie",
+    "sourcesNote": "Chaque étape renvoie à sa source publique. Les informations sont en cours de validation par l'équipe."
+  },
+  "news": {
+    "title": "Actualités",
+    "intro": "Activités publiques, conférences, rencontres et interventions.",
+    "featured": "À la une",
+    "all": "Toutes",
+    "categories": {
+      "institution": "Institution",
+      "conference": "Conférences",
+      "rencontre": "Rencontres",
+      "intervention": "Interventions"
+    },
+    "empty": "Aucune actualité dans cette catégorie pour le moment.",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "page": "Page {page} sur {total}",
+    "share": "Partager",
+    "copy": "Copier le lien",
+    "copied": "Lien copié",
+    "originalSource": "Lire la source originale",
+    "related": "Autres actualités",
+    "readMoreLabel": "Lire"
+  },
+  "publications": {
+    "title": "Publications",
+    "intro": "Une sélection d'ouvrages, de contributions scientifiques et de discours.",
+    "ouvrage": "Ouvrages",
+    "article": "Articles et contributions scientifiques",
+    "discours": "Discours et conférences",
+    "consult": "Consulter",
+    "empty": "Publications à venir.",
+    "coverToProvide": "Couverture à fournir"
+  },
+  "gallery": {
+    "title": "Galerie",
+    "intro": "Photographies et vidéos de son parcours et de ses activités publiques.",
+    "all": "Tous les albums",
+    "open": "Agrandir",
+    "close": "Fermer",
+    "prev": "Image précédente",
+    "next": "Image suivante",
+    "counter": "{current} sur {total}"
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Pour une demande d'entretien, une invitation ou une sollicitation institutionnelle, merci d'utiliser ce formulaire. Chaque message est lu par l'équipe.",
+    "name": "Nom et prénom",
+    "email": "Adresse e-mail",
+    "subject": "Objet",
+    "message": "Message",
+    "send": "Envoyer le message",
+    "sending": "Envoi…",
+    "success": "Merci, votre message a bien été transmis. L'équipe vous répondra dans les meilleurs délais.",
+    "error": "L'envoi a échoué. Merci de vérifier les champs et de réessayer.",
+    "rate": "Trop d'envois en peu de temps. Merci de réessayer dans quelques minutes.",
+    "privacy": "Vos données ne servent qu'à répondre à votre message. Voir la politique de confidentialité.",
+    "required": "Champ obligatoire",
+    "invalidEmail": "Adresse e-mail invalide"
+  },
+  "footer": {
+    "legal": "Mentions légales",
+    "privacy": "Politique de confidentialité",
+    "social": "Réseaux sociaux",
+    "socialPending": "Comptes officiels à confirmer",
+    "rights": "Tous droits réservés.",
+    "photoCredit": "Portrait : TchibozoAvocat, Wikimedia Commons, licence CC BY-SA 4.0."
+  },
+  "legal": {
+    "title": "Mentions légales",
+    "privacyTitle": "Politique de confidentialité"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "body": "La page demandée n'existe pas ou a été déplacée.",
+    "home": "Retour à l'accueil"
+  }
+}
