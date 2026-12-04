@@ -6,8 +6,15 @@
  */
 import type { GalleryItem, News, Publication, SiteText, TimelineEvent } from "./types";
 
-const PORTRAIT = "/images/portrait-commons.jpg";
-const PORTRAIT_CREDIT = "TchibozoAvocat, Wikimedia Commons, CC BY-SA 4.0";
+const AN = "https://assemblee-nationale.bj/wp-content/uploads/";
+const AN_CREDIT = "Assemblée nationale du Bénin";
+const PORTRAIT = `${AN}PAN-DJOGBENOU-Joseph-Fifamin.png`;
+const PORTRAIT_LANDSCAPE = `${AN}PAN-DJOGBENOU-Joseph-5036x3357-1024x683.jpg`;
+const SRC_AAHJF = "https://assemblee-nationale.bj/index.php/2026/02/16/association-africaine-des-hautes-juridictions-francophones-le-pan-joseph-fifamin-djogbenou-prend-part-a-la-ceremonie-douverture-de-des-21eme-assises-statutaires-a-cotonou/";
+const SRC_SYNAPA = "https://assemblee-nationale.bj/index.php/2026/02/18/assemblee-nationale-le-president-joseph-fifamin-djogbenou-echange-avec-le-bureau-du-syndicat-du-personnel-2/";
+const SRC_PAYSBAS = "https://assemblee-nationale.bj/index.php/2026/02/23/audience-a-lassemblee-nationale-le-president-joseph-djogbenou-echange-avec-lambassadeur-du-royaume-des-pays-bas-pres-le-benin/";
+const SRC_CES = "https://assemblee-nationale.bj/index.php/2026/02/24/ouverture-de-la-premiere-session-ordinaire-du-ces-au-titre-de-lannee-2026-le-president-gbaguidi-felicite-le-professeur-joseph-fifamin-djogbenou-pour-son-election-au-perchoir/";
+const img = (name: string) => `${AN}${name}.jpeg`;
 
 export const seedTexts: SiteText[] = [
   {
@@ -66,8 +73,8 @@ export const seedNews: News[] = [
     excerpt_en: "At his installation as President of the National Assembly in Porto-Novo, Joseph Djogbénou received the highest distinction of Benin's National Order.",
     body_fr: "Le 15 avril 2026 à Porto-Novo, au cours de la cérémonie d'installation officielle du président de l'Assemblée nationale, Joseph Djogbénou a été élevé à la dignité de Grand-Croix de l'Ordre national du Bénin.\n\nLa distinction lui a été remise par la Grande chancelière des Ordres nationaux. Elle découle de la loi n° 2024-24 du 26 juin 2024, qui prévoit l'investiture de droit du président de l'Assemblée nationale dans cette dignité.",
     body_en: "On 15 April 2026 in Porto-Novo, during the official installation ceremony of the President of the National Assembly, Joseph Djogbénou was raised to the dignity of Grand Cross of the National Order of Benin.\n\nThe distinction was presented by the Grand Chancellor of the National Orders, under Law No. 2024-24 of 26 June 2024, which provides for the President of the National Assembly to hold this dignity by right.",
-    image_url: null,
-    image_credit: null,
+    image_url: PORTRAIT_LANDSCAPE,
+    image_credit: AN_CREDIT,
     source_url: "https://lanouvelletribune.info/2026/04/benin-joseph-djogbenou-eleve-a-la-dignite-de-grand-croix-de-lordre-national/",
     featured: false,
     status: "published",
@@ -83,8 +90,8 @@ export const seedNews: News[] = [
     excerpt_en: "The only candidate at the inaugural sitting, Joseph Djogbénou was elected with 109 votes in favour, none against and no abstentions.",
     body_fr: "Le dimanche 8 février 2026, lors de la séance inaugurale de la 10ᵉ législature, les députés ont élu Joseph Djogbénou à la présidence de l'Assemblée nationale du Bénin.\n\nSeul candidat, il a recueilli 109 voix pour, aucune contre et aucune abstention. Il succède à Louis Vlavonou.",
     body_en: "On Sunday 8 February 2026, at the inaugural sitting of the 10th legislature, members of Parliament elected Joseph Djogbénou President of the National Assembly of Benin.\n\nThe only candidate, he received 109 votes in favour, none against and no abstentions. He succeeds Louis Vlavonou.",
-    image_url: null,
-    image_credit: null,
+    image_url: PORTRAIT,
+    image_credit: AN_CREDIT,
     source_url: "https://beninwebtv.bj/benin-joseph-djogbenou-elu-president-de-lassemblee-nationale-pour-la-10%e1%b5%89-legislature/",
     featured: true,
     status: "published",
@@ -106,6 +113,74 @@ export const seedNews: News[] = [
     featured: false,
     status: "published",
   },
+  {
+    id: "n4",
+    slug: "assises-aa-hjf-sofitel-cotonou",
+    category: "conference",
+    published_at: "2026-02-16",
+    title_fr: "Ouverture des 21ᵉˢ assises de l'Association africaine des hautes juridictions francophones",
+    title_en: "Opening of the 21st statutory meetings of the African Association of Francophone High Courts",
+    excerpt_fr: "Au Dôme du Sofitel Marina Hôtel de Cotonou, le président de l'Assemblée nationale a pris part à l'ouverture des assises de l'AA-HJF, couplées à un colloque international.",
+    excerpt_en: "At the Dome of the Sofitel Marina Hotel in Cotonou, the President of the National Assembly attended the opening of the AA-HJF statutory meetings and an international symposium.",
+    body_fr: "Le lundi 16 février 2026, le Dôme du Sofitel Marina Hôtel de Cotonou a accueilli la cérémonie d'ouverture des 21ᵉˢ assises statutaires de l'Association africaine des hautes juridictions francophones (AA-HJF). Elles étaient couplées à un colloque international consacré à « La protection juridictionnelle des droits fondamentaux en contexte de crises sécuritaires ».\n\nOrganisé par la Cour suprême du Bénin, l'événement a réuni des présidents et membres de hautes juridictions africaines, des experts, des universitaires et des partenaires, dont l'Organisation internationale de la Francophonie. Le Professeur Joseph Fifamin Djogbénou, président de l'Assemblée nationale, figurait parmi les présidents d'institutions présents.",
+    body_en: "On Monday 16 February 2026, the Dome of the Sofitel Marina Hotel in Cotonou hosted the opening ceremony of the 21st statutory meetings of the African Association of Francophone High Courts (AA-HJF), held together with an international symposium on « The judicial protection of fundamental rights in times of security crises ».\n\nOrganised by the Supreme Court of Benin, the event brought together presidents and members of African high courts, experts, academics and partners including the International Organisation of La Francophonie. Professor Joseph Fifamin Djogbénou, President of the National Assembly, was among the heads of institutions in attendance.",
+    image_url: img("WhatsApp-Image-2026-02-16-at-20.25.03-1"),
+    image_credit: AN_CREDIT,
+    source_url: SRC_AAHJF,
+    featured: false,
+    status: "published",
+  },
+  {
+    id: "n5",
+    slug: "rencontre-syndicat-personnel-parlementaire",
+    category: "rencontre",
+    published_at: "2026-02-18",
+    title_fr: "Rencontre avec le bureau du syndicat du personnel parlementaire",
+    title_en: "Meeting with the parliamentary staff union",
+    excerpt_fr: "Le président de l'Assemblée nationale a ouvert une série de rencontres avec l'administration parlementaire en recevant le bureau exécutif du Synapa.",
+    excerpt_en: "The President of the National Assembly began a series of meetings with the parliamentary administration by receiving the executive board of the staff union, Synapa.",
+    body_fr: "Le mercredi 18 février 2026, Joseph Fifamin Djogbénou a entamé une série de rencontres avec le personnel de l'administration parlementaire. Il a d'abord reçu le bureau exécutif du Syndicat autonome du personnel de l'Assemblée nationale (Synapa).\n\nLe secrétaire général du syndicat a présenté cette audience comme une démarche de prise de contact et de dialogue, et a assuré le président de l'accompagnement du personnel tout au long de la législature.",
+    body_en: "On Wednesday 18 February 2026, Joseph Fifamin Djogbénou began a series of meetings with the staff of the parliamentary administration, starting with the executive board of the National Assembly staff union (Synapa).\n\nThe union's secretary general described the meeting as a first contact aimed at dialogue, and pledged the staff's support throughout the legislature.",
+    image_url: img("WhatsApp-Image-2026-02-25-at-19.09.35-1"),
+    image_credit: AN_CREDIT,
+    source_url: SRC_SYNAPA,
+    featured: false,
+    status: "published",
+  },
+  {
+    id: "n6",
+    slug: "audience-ambassadeur-pays-bas",
+    category: "rencontre",
+    published_at: "2026-02-23",
+    title_fr: "Audience avec l'ambassadeur du Royaume des Pays-Bas",
+    title_en: "Audience with the Ambassador of the Kingdom of the Netherlands",
+    excerpt_fr: "Au Palais des Gouverneurs à Porto-Novo, le président de l'Assemblée nationale a reçu l'ambassadeur Joris P.W. Jurriëns pour évoquer la coopération entre les deux pays.",
+    excerpt_en: "At the Governors' Palace in Porto-Novo, the President of the National Assembly received Ambassador Joris P.W. Jurriëns to discuss cooperation between the two countries.",
+    body_fr: "Le lundi 23 février 2026, à son cabinet du Palais des Gouverneurs à Porto-Novo, le président Joseph Fifamin Djogbénou a reçu en audience Joris P.W. Jurriëns, ambassadeur extraordinaire et plénipotentiaire du Royaume des Pays-Bas près le Bénin.\n\nLes échanges ont porté sur la coopération bilatérale, notamment les programmes de l'Institut pour la gouvernance démocratique (IGD) qui renforcent les capacités des jeunes et des femmes.",
+    body_en: "On Monday 23 February 2026, at his office in the Governors' Palace in Porto-Novo, President Joseph Fifamin Djogbénou received Joris P.W. Jurriëns, Ambassador Extraordinary and Plenipotentiary of the Kingdom of the Netherlands to Benin.\n\nTheir discussion covered bilateral cooperation, including the programmes of the Institute for Democratic Governance (IGD) that build the capacities of young people and women.",
+    image_url: img("WhatsApp-Image-2026-02-25-at-19.09.47-1"),
+    image_credit: AN_CREDIT,
+    source_url: SRC_PAYSBAS,
+    featured: false,
+    status: "published",
+  },
+  {
+    id: "n7",
+    slug: "session-conseil-economique-et-social-2026",
+    category: "institution",
+    published_at: "2026-02-24",
+    title_fr: "Ouverture de la première session ordinaire 2026 du Conseil économique et social",
+    title_en: "Opening of the Economic and Social Council's first ordinary session of 2026",
+    excerpt_fr: "Invité à la cérémonie d'ouverture au Novotel Orisha de Cotonou, le président de l'Assemblée nationale a été félicité par le président du CES pour son élection au perchoir.",
+    excerpt_en: "A guest at the opening ceremony at the Novotel Orisha in Cotonou, the President of the National Assembly was congratulated by the Council's president on his election.",
+    body_fr: "Le mardi 24 février 2026, la salle de conférence du Novotel Orisha de Cotonou a accueilli l'ouverture officielle de la première session ordinaire du Conseil économique et social (CES) au titre de l'année 2026, en présence du président de l'Assemblée nationale, le Professeur Joseph Fifamin Djogbénou.\n\nDans son discours, le président du CES, Conrad Gbaguidi, l'a félicité pour son élection à la tête du Parlement.",
+    body_en: "On Tuesday 24 February 2026, the conference room of the Novotel Orisha in Cotonou hosted the official opening of the first ordinary session of 2026 of the Economic and Social Council (CES), attended by the President of the National Assembly, Professor Joseph Fifamin Djogbénou.\n\nIn his speech, CES President Conrad Gbaguidi congratulated him on his election as head of Parliament.",
+    image_url: img("WhatsApp-Image-2026-02-25-at-19.09.57"),
+    image_credit: AN_CREDIT,
+    source_url: SRC_CES,
+    featured: false,
+    status: "published",
+  },
 ];
 
 export const seedPublications: Publication[] = [
@@ -115,11 +190,25 @@ export const seedPublications: Publication[] = [
   { id: "p4", kind: "discours", title_fr: "« Des perles pour les noces ou des noces pour des perles ? »", title_en: null, year: "2023", publisher: "Leçon inaugurale, Kinshasa", description_fr: "Leçon inaugurale du colloque « L'OHADA, trente ans après : bilan et perspectives », prononcée le 18 octobre 2023.", description_en: "Inaugural lecture of the symposium « OHADA, thirty years on: record and prospects », delivered on 18 October 2023.", cover_url: null, link_url: "https://www.ohada.com/uploads/actualite/6974/Lecon-inaugurale-Joseph-Djogbenou-Kinshasa-18102023.pdf", sort: 40, status: "published" },
 ];
 
-export const seedGallery: GalleryItem[] = [
-  { id: "g1", album_fr: "Portraits", album_en: "Portraits", caption_fr: "Joseph Djogbénou", caption_en: "Joseph Djogbénou", taken_on: "2016-06-04", media_type: "image", media_url: PORTRAIT, video_url: null, credit: PORTRAIT_CREDIT, width: 183, height: 276, sort: 10, status: "published" },
-  { id: "g2", album_fr: "Assemblée nationale", album_en: "National Assembly", caption_fr: "Installation à la présidence de l'Assemblée nationale, Porto-Novo", caption_en: "Installation as President of the National Assembly, Porto-Novo", taken_on: "2026-04-15", media_type: "image", media_url: null, video_url: null, credit: null, width: null, height: null, sort: 20, status: "published" },
-  { id: "g3", album_fr: "Assemblée nationale", album_en: "National Assembly", caption_fr: "Séance inaugurale de la 10ᵉ législature", caption_en: "Inaugural sitting of the 10th legislature", taken_on: "2026-02-08", media_type: "image", media_url: null, video_url: null, credit: null, width: null, height: null, sort: 30, status: "published" },
-  { id: "g4", album_fr: "Conférences", album_en: "Lectures", caption_fr: "Colloque du trentenaire de l'OHADA, Kinshasa", caption_en: "OHADA 30th anniversary symposium, Kinshasa", taken_on: "2023-10-18", media_type: "image", media_url: null, video_url: null, credit: null, width: null, height: null, sort: 40, status: "published" },
+type G = Omit<GalleryItem, "id" | "status" | "media_type" | "video_url" | "width" | "height"> & Partial<Pick<GalleryItem, "width" | "height">>;
+const AAHJF = { album_fr: "Assises de l'AA-HJF, Sofitel Marina Cotonou", album_en: "AA-HJF meetings, Sofitel Marina Cotonou", taken_on: "2026-02-16", credit: AN_CREDIT };
+const galleryRows: G[] = [
+  { album_fr: "Portraits officiels", album_en: "Official portraits", caption_fr: "Portrait officiel du président de l'Assemblée nationale", caption_en: "Official portrait of the President of the National Assembly", taken_on: null, media_url: PORTRAIT, credit: AN_CREDIT, width: 1170, height: 1954, sort: 10 },
+  { album_fr: "Portraits officiels", album_en: "Official portraits", caption_fr: "Joseph Fifamin Djogbénou", caption_en: "Joseph Fifamin Djogbénou", taken_on: null, media_url: PORTRAIT_LANDSCAPE, credit: AN_CREDIT, width: 1024, height: 683, sort: 20 },
+  ...["03-1", "03", "04-2", "04-3"].map((n, i) => ({ ...AAHJF, caption_fr: "Ouverture des 21ᵉˢ assises statutaires de l'AA-HJF", caption_en: "Opening of the 21st AA-HJF statutory meetings", media_url: img(`WhatsApp-Image-2026-02-16-at-20.25.${n}`), sort: 30 + i })),
+  ...["47-1", "47", "48"].map((n, i) => ({ album_fr: "Audiences", album_en: "Audiences", caption_fr: "Audience avec l'ambassadeur du Royaume des Pays-Bas, Porto-Novo", caption_en: "Audience with the Ambassador of the Netherlands, Porto-Novo", taken_on: "2026-02-23", credit: AN_CREDIT, media_url: img(`WhatsApp-Image-2026-02-25-at-19.09.${n}`), sort: 50 + i })),
+  ...["35-1", "35-2", "35"].map((n, i) => ({ album_fr: "Audiences", album_en: "Audiences", caption_fr: "Rencontre avec le bureau du Synapa", caption_en: "Meeting with the Synapa staff union board", taken_on: "2026-02-18", credit: AN_CREDIT, media_url: img(`WhatsApp-Image-2026-02-25-at-19.09.${n}`), sort: 60 + i })),
+  ...["57"].map((n, i) => ({ album_fr: "Institutions", album_en: "Institutions", caption_fr: "Session ordinaire du Conseil économique et social, Cotonou", caption_en: "Ordinary session of the Economic and Social Council, Cotonou", taken_on: "2026-02-24", credit: AN_CREDIT, media_url: img(`WhatsApp-Image-2026-02-25-at-19.09.${n}`), sort: 70 + i })),
 ];
 
-export const PORTRAIT_IMAGE = { src: PORTRAIT, credit: PORTRAIT_CREDIT, width: 183, height: 276 };
+export const seedGallery: GalleryItem[] = galleryRows.map((r, i) => ({
+  id: `g${i + 1}`,
+  media_type: "image",
+  video_url: null,
+  width: r.width ?? null,
+  height: r.height ?? null,
+  status: "published",
+  ...r,
+}));
+
+export const PORTRAIT_IMAGE = { src: PORTRAIT, credit: AN_CREDIT, width: 1170, height: 1954 };

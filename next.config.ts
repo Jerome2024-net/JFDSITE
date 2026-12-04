@@ -13,9 +13,11 @@ const nextConfig: NextConfig = {
   cacheComponents: false,
   images: {
     formats: ["image/avif", "image/webp"],
-    remotePatterns: supabaseHost
-      ? [{ protocol: "https", hostname: supabaseHost, pathname: "/storage/v1/object/public/**" }]
-      : [],
+    remotePatterns: [
+      // Photographies officielles publiées par l'Assemblée nationale du Bénin (utilisation autorisée).
+      { protocol: "https", hostname: "assemblee-nationale.bj", pathname: "/wp-content/uploads/**" },
+      ...(supabaseHost ? [{ protocol: "https" as const, hostname: supabaseHost, pathname: "/storage/v1/object/public/**" }] : []),
+    ],
   },
   experimental: {
     serverActions: { bodySizeLimit: "12mb" },

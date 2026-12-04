@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
 import { SITE_URL } from "./site";
+import { PORTRAIT_IMAGE } from "./seed";
 
 /** Chemin public d'une page selon la langue (le français n'a pas de préfixe). */
 export function localizedPath(locale: string, path: string) {
@@ -48,7 +49,7 @@ export function personJsonLd(locale: string) {
     alumniOf: { "@type": "CollegeOrUniversity", name: "Université d'Abomey-Calavi" },
     award: locale === "fr" ? "Grand-Croix de l'Ordre national du Bénin (2026)" : "Grand Cross of the National Order of Benin (2026)",
     url: `${SITE_URL}${localizedPath(locale, "/")}`,
-    image: `${SITE_URL}/images/portrait-commons.jpg`,
+    image: PORTRAIT_IMAGE.src,
   };
 }
 

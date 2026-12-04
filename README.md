@@ -56,8 +56,7 @@ Les libellés fixes de l'interface (menus, boutons) se trouvent dans `messages/f
 
 ## Contenus à fournir avant la mise en ligne
 
-- **Portrait officiel en haute définition**, et ses droits. Le portrait actuel vient de Wikimedia Commons (CC BY-SA 4.0, auteur TchibozoAvocat) et ne mesure que 183 × 276 px.
-- **Photographies authentiques et autorisées** pour les actualités et la galerie. Les emplacements sont marqués « Photographie à fournir ».
+- **Photographies.** Le portrait et les photos d'activités proviennent du site de l'Assemblée nationale (assemblee-nationale.bj). Leur utilisation a été autorisée par le demandeur du projet, et elles sont créditées. Elles sont pour l'instant chargées depuis ce site (`next.config.ts`, `remotePatterns`). Avant la mise en ligne, il est recommandé de les téléverser dans Supabase (bucket `media`) via l'administration, pour ne plus dépendre d'un site externe.
 - **Couvertures des ouvrages**, si leur reproduction est autorisée.
 - **Réseaux sociaux authentifiés.** Ils se renseignent dans `src/lib/site.ts`, et rien ne s'affiche tant que la liste est vide.
 - **Mentions légales.** Il faut renseigner l'éditeur, le responsable de la publication et l'hébergeur (passages marqués « À compléter »).
