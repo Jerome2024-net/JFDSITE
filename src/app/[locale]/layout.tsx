@@ -1,3 +1,4 @@
+import Script from "next/script";
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
@@ -27,6 +28,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   };
 }
 
+const MOTION_BOOT = `document.documentElement.classList.add("js");setTimeout(function(){if(!window.__jdMotion)document.documentElement.classList.remove("js")},2500);`;
+
 export const viewport: Viewport = {
   themeColor: "#FAF9F6",
   width: "device-width",
@@ -41,7 +44,11 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   const t = await getTranslations({ locale, namespace: "common" });
 
   return (
-    <html lang={locale} className={`${cormorant.variable} ${inter.variable}`}>
+    <html lang={locale} className={`${cormorant.variable} ${inter.variable}`} suppressHydrationWarning>
+      <head>
+        {/* Active les animations seulement si JavaScript tourne ; filet de sécurité si le script ne charge pas. */}
+        <script dangerouslySetInnerHTML={{ __html: MOTION_BOOT }} />
+      </head>
       <body>
         <NextIntlClientProvider>
           {!IS_OFFICIAL && (
@@ -51,6 +58,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
           <main id="contenu">{children}</main>
           <Footer />
         </NextIntlClientProvider>
+        <Script src="/js/motion.js" strategy="afterInteractive" />
       </body>
     </html>
   );

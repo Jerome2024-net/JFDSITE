@@ -142,3 +142,61 @@
   }
   .field:focus { outline: none; border-bottom-color: var(--color-night); box-shadow: 0 1px 0 0 var(--color-night); }
 }
+
+/* ── Animations ─────────────────────────────────────────────
+   Le contenu n'est masqué que si JavaScript est actif (classe .js posée dans <head>).
+   Tout est désactivé avec « réduire les animations ». */
+:root { --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1); }
+
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: 0.35s var(--ease-out-soft) both vt-out; }
+::view-transition-new(root) { animation: 0.55s var(--ease-out-soft) both vt-in; }
+@keyframes vt-out { to { opacity: 0; } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(10px); } }
+
+html.js [data-reveal] {
+  opacity: 0;
+  transition: opacity 0.9s var(--ease-out-soft) var(--d, 0s), transform 1.1s var(--ease-out-soft) var(--d, 0s), clip-path 1.3s var(--ease-out-soft) var(--d, 0s);
+  will-change: opacity, transform;
+}
+html.js [data-reveal="up"] { transform: translateY(22px); }
+html.js [data-reveal="left"] { transform: translateX(-22px); }
+html.js [data-reveal="mask"] { opacity: 1; clip-path: inset(0 0 100% 0); }
+html.js [data-reveal].in { opacity: 1; transform: none; clip-path: inset(0 0 0 0); }
+
+/* Entrée de page (chaque navigation) */
+.page-enter { animation: page-in 0.7s var(--ease-out-soft) both; }
+@keyframes page-in { from { opacity: 0; transform: translateY(8px); } }
+
+/* Ouverture de l'accueil : apparition échelonnée */
+.hero-in > * { animation: hero-in 1s var(--ease-out-soft) both; animation-delay: calc(var(--i, 0) * 0.12s + 0.1s); }
+@keyframes hero-in { from { opacity: 0; transform: translateY(24px); } }
+.rule-grow { transform-origin: left; animation: rule-grow 1.1s var(--ease-out-soft) 0.6s both; }
+@keyframes rule-grow { from { transform: scaleX(0); } }
+.portrait-in { animation: portrait-in 1.4s var(--ease-out-soft) 0.25s both; }
+@keyframes portrait-in { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+.portrait-in img { animation: portrait-zoom 2.2s var(--ease-out-soft) 0.25s both; }
+@keyframes portrait-zoom { from { transform: scale(1.12); } }
+.frame-in { animation: frame-in 1.2s var(--ease-out-soft) 0.1s both; }
+@keyframes frame-in { from { opacity: 0; transform: scale(0.97); } }
+
+/* Survols */
+.book-lift { transition: transform 0.6s var(--ease-out-soft), box-shadow 0.6s var(--ease-out-soft); }
+.group:hover .book-lift, .book-lift:hover { transform: translateY(-6px); box-shadow: 0 18px 30px -18px rgba(16, 29, 48, 0.55); }
+.chip { transition: border-color 0.4s, color 0.4s, background-color 0.4s; }
+.chip:hover { border-color: var(--color-gold); color: var(--color-gold); }
+
+/* En-tête : ombre légère au défilement */
+header.is-scrolled { box-shadow: 0 10px 30px -24px rgba(16, 29, 48, 0.45); }
+header { transition: box-shadow 0.5s var(--ease-out-soft), background-color 0.5s, border-color 0.5s; }
+
+@media (prefers-reduced-motion: reduce) {
+  html.js [data-reveal] { opacity: 1 !important; transform: none !important; clip-path: none !important; transition: none !important; }
+  .page-enter, .hero-in > *, .rule-grow, .portrait-in, .portrait-in img, .frame-in { animation: none !important; }
+  .book-lift, .group:hover .book-lift { transition: none; transform: none; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+}
+.hero-in > :nth-child(2) { --i: 1; }
+.hero-in > :nth-child(3) { --i: 2; }
+.hero-in > :nth-child(4) { --i: 3; }
+.hero-in > :nth-child(5) { --i: 4; }

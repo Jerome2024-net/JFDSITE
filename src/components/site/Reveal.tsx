@@ -1,21 +1,15 @@
-"use client";
+import type { CSSProperties, ReactNode } from "react";
 
-import { motion, useReducedMotion } from "motion/react";
-import type { ReactNode } from "react";
+type Variant = "up" | "fade" | "mask" | "left";
 
-/** Apparition discrète au défilement. Désactivée si l'utilisateur réduit les animations. */
-export function Reveal({ children, delay = 0, className }: { children: ReactNode; delay?: number; className?: string }) {
-  const reduce = useReducedMotion();
-  if (reduce) return <div className={className}>{children}</div>;
+/**
+ * Apparition au défilement, pilotée par public/js/motion.js (IntersectionObserver).
+ * Sans JavaScript ou avec « réduire les animations », le contenu reste visible.
+ */
+export function Reveal({ children, delay = 0, className, variant = "up", as: Tag = "div" }: { children: ReactNode; delay?: number; className?: string; variant?: Variant; as?: "div" | "li" | "section" }) {
   return (
-    <motion.div
-      className={className}
-      initial={{ opacity: 0, y: 18 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "0px 0px -8% 0px" }}
-      transition={{ duration: 0.9, delay, ease: [0.22, 1, 0.36, 1] }}
-    >
+    <Tag data-reveal={variant} className={className} style={delay ? ({ "--d": `${delay}s` } as CSSProperties) : undefined}>
       {children}
-    </motion.div>
+    </Tag>
   );
 }

@@ -6,7 +6,7 @@ import { PUBLICATION_KINDS } from "@/lib/types";
 import { PageHeader } from "@/components/site/PageHeader";
 import { BookCover } from "@/components/site/BookCover";
 import { Reveal } from "@/components/site/Reveal";
-import { DomainList, workStats } from "@/components/site/IntellectualWork";
+import { DomainList, countAttr, workStats } from "@/components/site/IntellectualWork";
 
 export const revalidate = 300;
 
@@ -30,7 +30,7 @@ export default async function PublicationsPage({ params }: { params: Promise<{ l
           <dl className="grid grid-cols-3 gap-4 sm:gap-6 lg:col-span-6">
             {workStats(pubs, locale).map(([v, l]) => (
               <div key={l}>
-                <dt className="font-serif text-[1.45rem] leading-none min-[375px]:text-[1.85rem] text-night sm:text-[2.6rem]">{v}</dt>
+                <dt className="font-serif text-[1.45rem] leading-none min-[375px]:text-[1.85rem] text-night sm:text-[2.6rem]" {...countAttr(v)}>{v}</dt>
                 <dd className="mt-2 text-sm leading-snug text-muted">{l}</dd>
               </div>
             ))}

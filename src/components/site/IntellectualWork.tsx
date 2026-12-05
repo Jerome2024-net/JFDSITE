@@ -24,11 +24,13 @@ export function workStats(pubs: Publication[], locale: string) {
   ] as [string, string][];
 }
 
+export const countAttr = (v: string) => (/^\d+$/.test(v) ? { "data-count": v } : {});
+
 export function DomainList({ locale, dark = false }: { locale: string; dark?: boolean }) {
   return (
     <ul className="flex flex-wrap gap-2">
       {DOMAINS[locale === "en" ? "en" : "fr"].map((d) => (
-        <li key={d} className={`border px-3 py-1.5 text-[0.78rem] tracking-[0.04em] ${dark ? "border-ivory/20 text-ivory/85" : "border-line text-ink/80"}`}>
+        <li key={d} className={`chip border px-3 py-1.5 text-[0.78rem] tracking-[0.04em] ${dark ? "border-ivory/20 text-ivory/85" : "border-line text-ink/80"}`}>
           {d}
         </li>
       ))}
@@ -57,7 +59,7 @@ export async function IntellectualWork({ pubs, locale }: { pubs: Publication[]; 
             <dl className="mt-10 grid grid-cols-3 gap-4 sm:gap-6 border-t border-ivory/15 pt-8">
               {stats.map(([v, l]) => (
                 <div key={l}>
-                  <dt className="font-serif text-[1.45rem] leading-none min-[375px]:text-[1.85rem] text-ivory sm:text-[2.1rem]">{v}</dt>
+                  <dt className="font-serif text-[1.45rem] leading-none min-[375px]:text-[1.85rem] text-ivory sm:text-[2.1rem]" {...countAttr(v)}>{v}</dt>
                   <dd className="mt-2 text-[0.8rem] leading-snug text-ivory/65">{l}</dd>
                 </div>
               ))}

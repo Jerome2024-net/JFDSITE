@@ -59,7 +59,7 @@ export default async function HomePage({
       {/* ── Ouverture ─────────────────────────────────────────── */}
       <section className="shell grid items-center gap-12 pb-20 pt-10 md:pt-16 lg:grid-cols-12 lg:gap-8 lg:pb-28">
         <div className="order-2 min-w-0 lg:order-1 lg:col-span-7 lg:pr-8">
-          <Reveal>
+          <div className="hero-in">
             <p className="eyebrow">{t("eyebrow")}</p>
             <h1 className="mt-6 font-serif text-display text-night max-[374px]:text-[2.6rem]">
               Joseph <span className="italic">Fifamè</span>
@@ -79,12 +79,12 @@ export default async function HomePage({
                 {t("ctaSecondary")}
               </Link>
             </div>
-          </Reveal>
+          </div>
         </div>
         <div className="order-1 lg:order-2 lg:col-span-5">
           <figure className="relative mx-auto w-full max-w-[22rem] lg:ml-auto lg:mr-0">
-            <div className="border border-gold/70 p-2.5 md:p-3">
-              <div className="relative aspect-[4/5] overflow-hidden bg-ivory-deep">
+            <div className="frame-in border border-gold/70 p-2.5 md:p-3">
+              <div className="portrait-in relative aspect-[4/5] overflow-hidden bg-ivory-deep">
                 <Image
                   src={PORTRAIT_IMAGE.src}
                   alt={t("portraitAlt")}
