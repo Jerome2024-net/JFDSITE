@@ -61,7 +61,7 @@ export default async function HomePage({
         <div className="order-2 min-w-0 lg:order-1 lg:col-span-7 lg:pr-8">
           <div className="hero-in">
             <p className="eyebrow">{t("eyebrow")}</p>
-            <h1 className="mt-6 font-serif text-display text-night max-[374px]:text-[2.6rem]">
+            <h1 className="mt-6 font-serif text-[clamp(2.4rem,5.6vw,5.4rem)] leading-[0.98] text-night">
               Joseph <span className="italic">Fifamè</span>
               <br />
               <span className="tracking-[0.02em]">DJOGBENOU</span>

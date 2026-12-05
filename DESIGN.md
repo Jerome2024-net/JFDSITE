@@ -27,7 +27,7 @@ Pas de dégradés, pas d'ombres marquées, pas de cartes empilées : la séparat
 
 ## Identité
 
-- **Monogramme « JD »** (`components/site/Monogram.tsx`, `app/icon.svg`) : deux capitales serif dans un cadre d'un filet or, avec un trait or sous les lettres.
+- **Monogramme « JFD »** (`components/site/Monogram.tsx`, `app/icon.svg`) : trois capitales serif dans un cadre d'un filet or, avec un trait or sous les lettres.
 - **Logotype :** le monogramme, suivi du nom en Cormorant.
 - **Interdits :** aucun symbole politique, logo de parti ni emblème institutionnel.
 

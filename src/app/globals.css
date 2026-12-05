@@ -143,6 +143,10 @@
   .field:focus { outline: none; border-bottom-color: var(--color-night); box-shadow: 0 1px 0 0 var(--color-night); }
 }
 
+/* Les éléments de grille peuvent rétrécir sous leur contenu (évite tout débordement horizontal, notamment sous Safari). */
+.grid > * { min-width: 0; }
+h2, h3 { overflow-wrap: break-word; }
+
 /* ── Animations ─────────────────────────────────────────────
    Le contenu n'est masqué que si JavaScript est actif (classe .js posée dans <head>).
    Tout est désactivé avec « réduire les animations ». */
