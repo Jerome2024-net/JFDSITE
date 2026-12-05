@@ -57,7 +57,7 @@ export async function IntellectualWork({ pubs, locale }: { pubs: Publication[]; 
             <dl className="mt-10 grid grid-cols-3 gap-4 sm:gap-6 border-t border-ivory/15 pt-8">
               {stats.map(([v, l]) => (
                 <div key={l}>
-                  <dt className="font-serif text-[1.45rem] leading-none min-[375px]:text-[1.85rem] text-ivory sm:text-[2.4rem]">{v}</dt>
+                  <dt className="font-serif text-[1.45rem] leading-none min-[375px]:text-[1.85rem] text-ivory sm:text-[2.1rem]">{v}</dt>
                   <dd className="mt-2 text-[0.8rem] leading-snug text-ivory/65">{l}</dd>
                 </div>
               ))}
