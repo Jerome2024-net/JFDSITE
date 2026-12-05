@@ -27,17 +27,27 @@ export default async function ParcoursPage({ params }: { params: Promise<{ local
       <PageHeader eyebrow="Joseph Djogbénou" title={t("title")} intro={t("intro")} />
 
       <section className="border-t border-line">
-        <div className="shell grid gap-px bg-line md:grid-cols-3">
-          {TIMELINE_DIMENSIONS.map((d, i) => {
-            const text = texts[`bio_${d}`];
-            return (
-              <Reveal key={d} delay={i * 0.08} className="bg-ivory py-12 md:px-8 md:first:pl-0 md:last:pr-0">
-                <p className="font-serif text-[3.5rem] leading-none text-gold">{["I", "II", "III"][i]}</p>
-                <h2 className="mt-6 font-serif text-h3 text-night">{t(d)}</h2>
-                <p className="mt-5 leading-relaxed text-ink/85">{text ? tr(text, "body", locale) : ""}</p>
-              </Reveal>
-            );
-          })}
+        <div className="shell py-20 md:py-28">
+          <ol className="divide-y divide-line border-y border-line">
+            {TIMELINE_DIMENSIONS.map((d, i) => {
+              const text = texts[`bio_${d}`];
+              return (
+                <li key={d}>
+                  <Reveal delay={i * 0.06} className="grid gap-6 py-12 md:grid-cols-12 md:gap-10 md:py-16">
+                    <div className="flex items-baseline gap-5 md:col-span-5 lg:col-span-4">
+                      <span className="w-12 shrink-0 font-serif text-[2.25rem] leading-none text-gold md:w-14 md:text-[2.75rem]" aria-hidden="true">
+                        {["I", "II", "III"][i]}
+                      </span>
+                      <h2 className="font-serif text-h3 leading-tight text-night">{t(d)}</h2>
+                    </div>
+                    <p className="max-w-[62ch] text-[1.05rem] leading-[1.8] text-ink/85 md:col-span-7 lg:col-span-7 lg:col-start-6">
+                      {text ? tr(text, "body", locale) : ""}
+                    </p>
+                  </Reveal>
+                </li>
+              );
+            })}
+          </ol>
         </div>
       </section>
 
