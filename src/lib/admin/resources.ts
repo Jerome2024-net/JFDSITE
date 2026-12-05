@@ -67,10 +67,10 @@ export const RESOURCES: Resource[] = [
       { name: "year", label: "Année" },
     ],
     titleField: "title_fr",
-    publicPath: "/publications",
+    publicPath: "/contributions",
     fields: [
       { name: "title", label: "Titre", type: "text", bilingual: true, required: true, wide: true },
-      { name: "kind", label: "Catégorie", type: "select", required: true, options: opt(PUBLICATION_KINDS, { ouvrage: "Ouvrage", article: "Article ou contribution scientifique", discours: "Discours ou conférence" }) },
+      { name: "kind", label: "Catégorie", type: "select", required: true, options: opt(PUBLICATION_KINDS, { ouvrage: "Ouvrage", article: "Article ou contribution scientifique", discours: "Discours ou conférence", reflexion: "Réflexion (tribune, entretien, essai)" }) },
       { name: "year", label: "Année ou date", type: "text" },
       { name: "publisher", label: "Éditeur, revue ou lieu", type: "text" },
       { name: "description", label: "Description", type: "textarea", bilingual: true, wide: true },

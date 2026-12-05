@@ -70,11 +70,11 @@ export default async function HomePage({
               {t("tagline")}
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-5 md:mt-10">
-              <Link href="/parcours" className="btn-primary">
+              <Link href="/contributions" className="btn-primary">
                 {t("ctaPrimary")}{" "}
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
-              <Link href="/publications" className="link-arrow text-night">
+              <Link href="/actualites" className="link-arrow text-night">
                 {t("ctaSecondary")}
               </Link>
             </div>

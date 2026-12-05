@@ -21,7 +21,7 @@ Sans variables Supabase, le site public fonctionne avec les contenus de démonst
 ## Mettre en place Supabase
 
 1. Créer un projet sur supabase.com et copier l'URL et la clé `anon` dans `.env.local`.
-2. Appliquer le schéma : `supabase/migrations/20261204000000_init.sql` puis `20261205000000_publications_buy_url.sql`, dans cet ordre. Ils créent les tables, les politiques RLS et le bucket `media`. On peut passer par le SQL Editor ou par `supabase db push`.
+2. Appliquer le schéma : `supabase/migrations/20261204000000_init.sql` puis `20261205000000_publications_buy_url.sql` et `20261205010000_publications_reflexion.sql`, dans cet ordre. Ils créent les tables, les politiques RLS et le bucket `media`. On peut passer par le SQL Editor ou par `supabase db push`.
 3. Charger les contenus de départ : `supabase/seed.sql`. Pour le régénérer après une modification de `src/lib/seed.ts`, lancer `npm run seed:sql`.
 4. Créer le compte de l'équipe dans Authentication > Users (e-mail et mot de passe), puis l'autoriser :
    ```sql

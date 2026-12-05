@@ -15,7 +15,7 @@ export const NAV_ITEMS = [
   { key: "home", href: "/" },
   { key: "parcours", href: "/parcours" },
   { key: "actualites", href: "/actualites" },
-  { key: "publications", href: "/publications" },
+  { key: "contributions", href: "/contributions" },
   { key: "galerie", href: "/galerie" },
   { key: "contact", href: "/contact" },
 ] as const;

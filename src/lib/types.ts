@@ -3,7 +3,7 @@ export type Status = "draft" | "published";
 export const NEWS_CATEGORIES = ["institution", "conference", "rencontre", "intervention"] as const;
 export type NewsCategory = (typeof NEWS_CATEGORIES)[number];
 
-export const PUBLICATION_KINDS = ["ouvrage", "article", "discours"] as const;
+export const PUBLICATION_KINDS = ["ouvrage", "article", "discours", "reflexion"] as const;
 export type PublicationKind = (typeof PUBLICATION_KINDS)[number];
 
 export const TIMELINE_DIMENSIONS = ["academique", "juridique", "institutionnel"] as const;

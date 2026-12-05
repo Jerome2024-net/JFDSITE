@@ -68,7 +68,7 @@ export async function IntellectualWork({ pubs, locale }: { pubs: Publication[]; 
               <DomainList locale={locale} dark />
             </div>
             <div className="mt-9 flex flex-wrap items-center gap-x-8 gap-y-4 md:mt-12">
-              <Link href="/publications" className="link-arrow text-ivory">
+              <Link href="/contributions" className="link-arrow text-ivory">
                 {t("allPubs")} <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <a href={BOOKSTORE_AUTHOR_URL} target="_blank" rel="noopener noreferrer" className="link-arrow text-ivory/80">
