@@ -14,14 +14,12 @@ export const DOMAINS = {
 };
 
 export function workStats(pubs: Publication[], locale: string) {
-  const books = pubs.filter((p) => p.kind === "ouvrage");
-  const years = books.map((p) => Number(p.year)).filter(Boolean);
-  const first = years.length ? Math.min(...years) : null;
   const fr = locale === "fr";
+  const n = (k: Publication["kind"]) => pubs.filter((p) => p.kind === k).length;
   return [
-    [String(books.length), fr ? "ouvrages référencés" : "books listed"],
-    ...(first ? [[String(first), fr ? "première monographie" : "first monograph"]] : []),
-    ["OHADA", fr ? "domaine de référence" : "core field"],
+    [String(n("ouvrage")), fr ? "ouvrages et rapports" : "books and reports"],
+    [String(n("article")), fr ? "articles et contributions" : "articles and chapters"],
+    [String(n("discours")), fr ? "communications et conférences" : "papers and lectures"],
   ] as [string, string][];
 }
 
@@ -62,7 +60,7 @@ export async function IntellectualWork({ pubs, locale }: { pubs: Publication[]; 
               {stats.map(([v, l]) => (
                 <div key={l}>
                   <dt className="font-serif text-[1.45rem] leading-none min-[375px]:text-[1.85rem] text-ivory sm:text-[2.1rem]" {...countAttr(v)}>{v}</dt>
-                  <dd className="mt-2 text-[0.8rem] leading-snug text-ivory/65">{l}</dd>
+                  <dd className="mt-2 text-[0.75rem] leading-snug text-ivory/65 hyphens-auto [overflow-wrap:anywhere] min-[375px]:text-[0.8rem] min-[375px]:[overflow-wrap:normal]">{l}</dd>
                 </div>
               ))}
             </dl>

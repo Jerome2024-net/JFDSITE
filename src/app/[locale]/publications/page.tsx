@@ -33,7 +33,7 @@ export default async function PublicationsPage({ params }: { params: Promise<{ l
             {workStats(pubs, locale).map(([v, l]) => (
               <div key={l}>
                 <dt className="font-serif text-[1.45rem] leading-none min-[375px]:text-[1.85rem] text-night sm:text-[2.6rem]" {...countAttr(v)}>{v}</dt>
-                <dd className="mt-2 text-sm leading-snug text-muted">{l}</dd>
+                <dd className="mt-2 text-[0.78rem] leading-snug text-muted hyphens-auto [overflow-wrap:anywhere] min-[375px]:text-sm min-[375px]:[overflow-wrap:normal]">{l}</dd>
               </div>
             ))}
           </dl>
