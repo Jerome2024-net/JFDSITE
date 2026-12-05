@@ -24,7 +24,7 @@ export default async function ParcoursPage({ params }: { params: Promise<{ local
   return (
     <>
       <JsonLd data={personJsonLd(locale)} />
-      <PageHeader eyebrow="Joseph Fifamè DJOGBENOU" title={t("title")} intro={t("intro")} />
+      <PageHeader eyebrow="Joseph Fifamin DJOGBENOU" title={t("title")} intro={t("intro")} />
 
       <section className="border-t border-line">
         <div className="shell py-12 md:py-28">

@@ -51,7 +51,7 @@ export function Header() {
         {t("skip")}
       </a>
       <div className="shell flex h-16 items-center justify-between gap-3 sm:h-20 sm:gap-6">
-        <Link href="/" aria-label={`${t("home")} – Joseph Fifamè Djogbénou`} className="shrink-0">
+        <Link href="/" aria-label={`${t("home")} – Joseph Fifamin Djogbénou`} className="shrink-0">
           <Monogram className="h-9 w-auto sm:h-11" />
         </Link>
 

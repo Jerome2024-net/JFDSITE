@@ -33,7 +33,7 @@ export function pageMetadata({ locale, path, title, description, image, type = "
       description,
       siteName: "Joseph Djogbénou",
       locale: locale === "fr" ? "fr_FR" : "en_GB",
-      images: [image ? { url: image } : { url: DEFAULT_SHARE_IMAGE, width: 1200, height: 630, alt: "Joseph Fifamè DJOGBENOU" }],
+      images: [image ? { url: image } : { url: DEFAULT_SHARE_IMAGE, width: 1200, height: 630, alt: "Joseph Fifamin DJOGBENOU" }],
     },
     twitter: { card: "summary_large_image", title: title ?? "Joseph Djogbénou", description, images: [image ?? DEFAULT_SHARE_IMAGE] },
   };
@@ -43,8 +43,8 @@ export function personJsonLd(locale: string) {
   return {
     "@context": "https://schema.org",
     "@type": "Person",
-    name: "Joseph Fifamè Djogbénou",
-    alternateName: ["Joseph Djogbénou", "Joseph Fifamin Djogbénou"],
+    name: "Joseph Fifamin Djogbénou",
+    alternateName: ["Joseph Djogbénou", "Joseph Fifamè Djogbénou"],
     birthDate: "1969-03-20",
     birthPlace: { "@type": "Place", name: "Abomey, Bénin" },
     nationality: { "@type": "Country", name: "Bénin" },

@@ -36,7 +36,7 @@ export async function Footer() {
       <div className="border-t border-white/10">
         <div className="shell flex flex-col gap-4 py-6 text-xs text-ivory/60 md:flex-row md:items-center md:justify-between">
           <p>
-            © <CurrentYear /> Joseph Fifamè DJOGBENOU. {t("footer.rights")}
+            © <CurrentYear /> Joseph Fifamin DJOGBENOU. {t("footer.rights")}
           </p>
           <ul className="-my-2 flex gap-6">
             <li><Link href="/mentions-legales" className="link-quiet inline-block py-2 hover:text-ivory">{t("footer.legal")}</Link></li>
