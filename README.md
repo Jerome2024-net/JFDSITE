@@ -2,7 +2,7 @@
 
 Site personnel bilingue (FR / EN) du Professeur Joseph Djogbénou : accueil, parcours, actualités, publications, galerie, contact, et un espace d'administration réservé à l'équipe.
 
-> **Statut : version de travail.** Le site affiche un bandeau « non officiel » et n'est pas indexé tant que `NEXT_PUBLIC_SITE_STATUS` ne vaut pas `official`. Ne passez cette variable à `official` qu'après validation des contenus par l'équipe de M. Djogbénou.
+> **Statut : site officiel (depuis le 5 décembre 2026, domaine josephdjogbenou.org).** Avec `NEXT_PUBLIC_SITE_STATUS=official`, le bandeau « version de travail » disparaît et le site est indexé. Remettre `draft` pour une préproduction.
 
 ## Pile technique
 
@@ -66,7 +66,7 @@ Les libellés fixes de l'interface (menus, boutons) se trouvent dans `messages/f
 
 1. Importer le dépôt sur Vercel.
 2. Renseigner les variables de `.env.example`.
-3. Relier le domaine `josephdjogbenou.com`.
+3. Relier le domaine `josephdjogbenou.org`.
 
 Les pages publiques sont régénérées toutes les 5 minutes (ISR). Elles sont aussi rafraîchies immédiatement après chaque modification faite dans l'administration.
 

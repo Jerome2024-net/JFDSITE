@@ -1,4 +1,4 @@
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://josephdjogbenou.com").replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://josephdjogbenou.org").replace(/\/$/, "");
 
 /** Tant que le site n'est pas validé officiellement, un bandeau le signale. */
 export const IS_OFFICIAL = process.env.NEXT_PUBLIC_SITE_STATUS === "official";
