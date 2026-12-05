@@ -37,9 +37,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           <Reveal>
             <p className="eyebrow">{t("eyebrow")}</p>
             <h1 className="mt-6 font-serif text-display text-night">
-              Joseph
+              Joseph <span className="italic">Fifamè</span>
               <br />
-              Djogbénou
+              <span className="tracking-[0.02em]">DJOGBENOU</span>
             </h1>
             <span className="rule-gold mt-8" aria-hidden="true" />
             <p className="mt-8 max-w-[30ch] font-serif text-[1.6rem] italic leading-snug text-ink/85 md:text-[1.9rem]">{t("tagline")}</p>
@@ -56,7 +56,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         <div className="order-1 lg:order-2 lg:col-span-5">
           <figure className="relative mx-auto w-full max-w-[22rem] lg:ml-auto lg:mr-0">
             <div className="absolute -right-3 -top-3 h-full w-full border border-gold md:-right-5 md:-top-5" aria-hidden="true" />
-            <div className="relative aspect-[2/3] overflow-hidden bg-ivory-deep">
+            <div className="relative aspect-[4/5] overflow-hidden bg-ivory-deep">
               <Image
                 src={PORTRAIT_IMAGE.src}
                 alt={t("portraitAlt")}
@@ -66,9 +66,11 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                 className="object-cover object-top"
               />
             </div>
-            <figcaption className="mt-4 text-[0.7rem] leading-snug text-muted">
-              {tc("credit")} : {PORTRAIT_IMAGE.credit}
-            </figcaption>
+            {PORTRAIT_IMAGE.credit && (
+              <figcaption className="mt-4 text-[0.7rem] leading-snug text-muted">
+                {tc("credit")} : {PORTRAIT_IMAGE.credit}
+              </figcaption>
+            )}
           </figure>
         </div>
       </section>

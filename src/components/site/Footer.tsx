@@ -52,7 +52,7 @@ export async function Footer() {
       <div className="border-t border-white/10">
         <div className="shell flex flex-col gap-4 py-6 text-xs text-ivory/60 md:flex-row md:items-center md:justify-between">
           <p>
-            © <CurrentYear /> Joseph Djogbénou. {t("footer.rights")} <span className="block md:inline">{t("footer.photoCredit")}</span>
+            © <CurrentYear /> Joseph Fifamè DJOGBENOU. {t("footer.rights")} <span className="block md:inline">{t("footer.photoCredit")}</span>
           </p>
           <ul className="flex gap-6">
             <li><Link href="/mentions-legales" className="link-quiet hover:text-ivory">{t("footer.legal")}</Link></li>

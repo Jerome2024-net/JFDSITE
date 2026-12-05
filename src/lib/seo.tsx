@@ -40,8 +40,8 @@ export function personJsonLd(locale: string) {
   return {
     "@context": "https://schema.org",
     "@type": "Person",
-    name: "Joseph Djogbénou",
-    alternateName: "Joseph Fifamè Djogbénou",
+    name: "Joseph Fifamè Djogbénou",
+    alternateName: ["Joseph Djogbénou", "Joseph Fifamin Djogbénou"],
     birthDate: "1969-03-20",
     birthPlace: { "@type": "Place", name: "Abomey, Bénin" },
     nationality: { "@type": "Country", name: "Bénin" },
@@ -49,7 +49,7 @@ export function personJsonLd(locale: string) {
     alumniOf: { "@type": "CollegeOrUniversity", name: "Université d'Abomey-Calavi" },
     award: locale === "fr" ? "Grand-Croix de l'Ordre national du Bénin (2026)" : "Grand Cross of the National Order of Benin (2026)",
     url: `${SITE_URL}${localizedPath(locale, "/")}`,
-    image: PORTRAIT_IMAGE.src,
+    image: `${SITE_URL}${PORTRAIT_IMAGE.src}`,
   };
 }
 

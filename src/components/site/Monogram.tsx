@@ -18,8 +18,10 @@ export function Wordmark({ tone = "night" }: { tone?: "night" | "ivory" }) {
   return (
     <span className="flex items-center gap-3">
       <Monogram className="h-9 w-9 shrink-0" tone={tone} />
-      <span className={`font-serif text-[1.35rem] leading-none tracking-[-0.01em] ${tone === "night" ? "text-night" : "text-ivory"}`}>
-        Joseph Djogbénou
+      <span className={`font-serif text-[1.2rem] leading-none tracking-[-0.01em] sm:text-[1.35rem] ${tone === "night" ? "text-night" : "text-ivory"}`}>
+        <span className="hidden sm:inline">Joseph Fifamè </span>
+        <span className="sm:hidden">Joseph </span>
+        <span className="tracking-[0.04em]">DJOGBENOU</span>
       </span>
     </span>
   );
