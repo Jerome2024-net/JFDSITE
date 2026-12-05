@@ -19,6 +19,8 @@ const nextConfig: NextConfig = {
       // Couvertures d'ouvrages publiées par le libraire LGDJ et par OHADA.com.
       { protocol: "https", hostname: "www.lgdj.fr", pathname: "/**" },
       { protocol: "https", hostname: "www.ohada.com", pathname: "/uploads/actualite/**" },
+      // Page de titre du rapport AfriMAP (2010), publiée sur Yumpu.
+      { protocol: "https", hostname: "www.yumpu.com", pathname: "/fr/image/facebook/**" },
       ...(supabaseHost ? [{ protocol: "https" as const, hostname: supabaseHost, pathname: "/storage/v1/object/public/**" }] : []),
     ],
   },
