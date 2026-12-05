@@ -52,7 +52,7 @@ export function Header() {
       </a>
       <div className="shell flex h-16 items-center justify-between gap-3 sm:h-20 sm:gap-6">
         <Link href="/" aria-label={`${t("home")} – Joseph Fifamè Djogbénou`} className="shrink-0">
-          <Monogram className="h-9 w-9 sm:h-11 sm:w-11" />
+          <Monogram className="h-9 w-auto sm:h-11" />
         </Link>
 
         <nav aria-label="Navigation principale" className="hidden lg:block">

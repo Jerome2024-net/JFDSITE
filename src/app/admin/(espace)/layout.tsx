@@ -21,7 +21,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
       <aside className="border-b border-line bg-night text-ivory lg:sticky lg:top-0 lg:h-[100dvh] lg:border-b-0">
         <div className="flex h-full flex-col gap-6 p-5 lg:p-6">
           <Link href="/admin" className="flex items-center gap-3">
-            <Monogram className="h-9 w-9" tone="ivory" />
+            <Monogram className="h-9 w-auto" tone="ivory" />
             <span className="font-serif text-lg leading-tight">Administration</span>
           </Link>
           <AdminNav links={links} />

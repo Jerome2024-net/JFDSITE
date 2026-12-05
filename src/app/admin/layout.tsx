@@ -17,7 +17,7 @@ export default function AdminRootLayout({ children }: { children: React.ReactNod
           children
         ) : (
           <main className="mx-auto max-w-2xl px-6 py-24">
-            <Monogram className="h-12 w-12" />
+            <Monogram className="h-12 w-auto" />
             <h1 className="mt-8 font-serif text-h2 text-night">Administration non configurée</h1>
             <p className="mt-4 leading-relaxed text-muted">
               Renseignez <code>NEXT_PUBLIC_SUPABASE_URL</code> et <code>NEXT_PUBLIC_SUPABASE_ANON_KEY</code>, appliquez la migration
