@@ -3,6 +3,9 @@ import { routing } from "@/i18n/routing";
 import { SITE_URL } from "./site";
 import { PORTRAIT_IMAGE } from "./seed";
 
+/** Image de partage par défaut (monogramme JFD et nom), 1200 × 630. */
+export const DEFAULT_SHARE_IMAGE = "/images/og-jfd.png";
+
 /** Chemin public d'une page selon la langue (le français n'a pas de préfixe). */
 export function localizedPath(locale: string, path: string) {
   const clean = path === "/" ? "" : path;
@@ -30,9 +33,9 @@ export function pageMetadata({ locale, path, title, description, image, type = "
       description,
       siteName: "Joseph Djogbénou",
       locale: locale === "fr" ? "fr_FR" : "en_GB",
-      ...(image ? { images: [{ url: image }] } : {}),
+      images: [image ? { url: image } : { url: DEFAULT_SHARE_IMAGE, width: 1200, height: 630, alt: "Joseph Fifamè DJOGBENOU" }],
     },
-    twitter: { card: "summary_large_image", title: title ?? "Joseph Djogbénou", description },
+    twitter: { card: "summary_large_image", title: title ?? "Joseph Djogbénou", description, images: [image ?? DEFAULT_SHARE_IMAGE] },
   };
 }
 

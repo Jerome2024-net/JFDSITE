@@ -30,7 +30,6 @@ export async function generateMetadata({
     locale,
     path: "/",
     description: t("description"),
-    image: PORTRAIT_IMAGE.src,
     type: "profile",
   });
 }
