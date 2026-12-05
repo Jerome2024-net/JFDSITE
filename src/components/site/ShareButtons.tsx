@@ -16,16 +16,16 @@ export function ShareButtons({ url, title }: { url: string; title: string }) {
     { label: "WhatsApp", href: `https://wa.me/?text=${tt}%20${u}` },
   ];
   return (
-    <div className="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm">
-      <span className="text-xs uppercase tracking-[0.2em] text-gold-ink">{t("share")}</span>
+    <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm sm:gap-x-6">
+      <span className="w-full text-xs uppercase tracking-[0.2em] text-gold-ink sm:w-auto">{t("share")}</span>
       {targets.map((s) => (
-        <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" className="link-quiet text-night">
+        <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" className="link-quiet inline-flex min-h-10 items-center text-night">
           {s.label}
         </a>
       ))}
       <button
         type="button"
-        className="inline-flex items-center gap-2 text-night"
+        className="inline-flex min-h-10 items-center gap-2 text-night"
         onClick={async () => {
           try {
             await navigator.clipboard.writeText(url);

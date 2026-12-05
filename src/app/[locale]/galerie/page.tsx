@@ -35,7 +35,7 @@ export default async function GalleryPage({ params }: { params: Promise<{ locale
     <>
       <PageHeader eyebrow={t("all")} title={t("title")} intro={t("intro")} />
       <section className="border-t border-line">
-        <div className="shell py-16 md:py-20">
+        <div className="shell py-12 md:py-20">
           <GalleryGrid
             items={view}
             labels={{

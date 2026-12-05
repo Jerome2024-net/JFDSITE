@@ -64,7 +64,7 @@ export function GalleryGrid({ items, labels }: { items: GalleryView[]; labels: L
               type="button"
               aria-pressed={a === album}
               onClick={() => setAlbum(a)}
-              className={`shrink-0 px-4 py-2 text-sm transition-colors ${a === album ? "bg-night text-ivory" : "text-muted hover:text-night"}`}
+              className={`shrink-0 px-4 py-2.5 text-sm transition-colors ${a === album ? "bg-night text-ivory" : "text-muted hover:text-night"}`}
             >
               {a ?? labels.all}
             </button>
@@ -72,7 +72,7 @@ export function GalleryGrid({ items, labels }: { items: GalleryView[]; labels: L
         </div>
       )}
 
-      <ul className="mt-12 columns-1 gap-4 sm:columns-2 lg:columns-3">
+      <ul className="mt-8 columns-1 md:mt-12 gap-4 sm:columns-2 lg:columns-3">
         {shown.map((g, i) => (
           <li key={g.id} className="mb-4 break-inside-avoid">
             <figure>
@@ -101,7 +101,7 @@ export function GalleryGrid({ items, labels }: { items: GalleryView[]; labels: L
                   </span>
                 )}
               </button>
-              <figcaption className="mt-3 flex items-baseline justify-between gap-4 text-sm">
+              <figcaption className="mt-3 flex flex-col gap-1 text-sm sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
                 <span className="font-serif text-[1.1rem] leading-snug text-night">{g.caption}</span>
                 {g.date ? <span className="shrink-0 text-xs text-muted">{g.date}</span> : null}
               </figcaption>

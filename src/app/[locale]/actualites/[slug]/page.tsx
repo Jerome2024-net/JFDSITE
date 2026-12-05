@@ -55,24 +55,24 @@ export default async function ArticlePage({ params }: Props) {
           ...(item.source_url ? { isBasedOn: item.source_url } : {}),
         }}
       />
-      <header className="shell pb-12 pt-12 md:pt-20">
+      <header className="shell pb-10 pt-8 md:pb-12 md:pt-20">
         <Link href="/actualites" className="link-quiet text-sm text-muted">← {t("title")}</Link>
-        <div className="mt-10 flex items-center gap-3 text-xs tracking-[0.08em] text-muted">
+        <div className="mt-8 flex items-center gap-3 text-xs md:mt-10 tracking-[0.08em] text-muted">
           <time dateTime={item.published_at}>{formatDate(item.published_at, locale)}</time>
           <span className="h-px w-4 bg-gold" aria-hidden="true" />
           <span className="uppercase tracking-[0.18em] text-gold-ink">{t(`categories.${item.category}`)}</span>
         </div>
-        <h1 className="mt-6 max-w-[22ch] font-serif text-h1 text-night">{title}</h1>
-        <p className="mt-8 max-w-[58ch] font-serif text-[1.45rem] italic leading-snug text-ink/80">{tr(item, "excerpt", locale)}</p>
+        <h1 className="mt-5 max-w-[22ch] font-serif text-h1 md:mt-6 text-night">{title}</h1>
+        <p className="mt-6 max-w-[58ch] font-serif text-[1.2rem] italic sm:text-[1.45rem] md:mt-8 leading-snug text-ink/80">{tr(item, "excerpt", locale)}</p>
       </header>
 
       <div className="shell">
         <Photo src={item.image_url} alt={title} label={title} credit={item.image_credit} priority sizes="100vw" className="aspect-[16/9] max-h-[70vh] w-full md:aspect-[21/9]" />
       </div>
 
-      <div className="shell grid gap-12 py-16 md:py-24 lg:grid-cols-12">
+      <div className="shell grid gap-10 py-12 md:gap-12 md:py-24 lg:grid-cols-12">
         <div className="lg:col-span-7 lg:col-start-3">
-          <div className="prose-editorial text-[1.12rem] leading-[1.85] text-ink/90">
+          <div className="prose-editorial text-[1.02rem] leading-[1.75] md:text-[1.12rem] md:leading-[1.85] text-ink/90">
             {tr(item, "body", locale)
               .split(/\n{2,}/)
               .map((p, i) => <p key={i}>{p}</p>)}
@@ -93,9 +93,9 @@ export default async function ArticlePage({ params }: Props) {
 
       {related.length > 0 && (
         <section className="border-t border-line">
-          <div className="shell py-20">
+          <div className="shell py-14 md:py-20">
             <h2 className="font-serif text-h2 text-night">{t("related")}</h2>
-            <div className="mt-12 grid gap-12 md:grid-cols-2">
+            <div className="mt-8 grid gap-10 md:mt-12 md:grid-cols-2 md:gap-12">
               {related.map((n) => (
                 <NewsCard key={n.id} item={n} size="md" />
               ))}

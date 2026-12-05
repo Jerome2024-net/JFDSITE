@@ -16,9 +16,9 @@ export function Monogram({ className = "h-10 w-10", tone = "night" }: Props) {
 
 export function Wordmark({ tone = "night" }: { tone?: "night" | "ivory" }) {
   return (
-    <span className="flex items-center gap-3">
-      <Monogram className="h-9 w-9 shrink-0" tone={tone} />
-      <span className={`font-serif text-[1.08rem] leading-none tracking-[-0.01em] sm:text-[1.35rem] ${tone === "night" ? "text-night" : "text-ivory"}`}>
+    <span className="flex items-center gap-2.5 sm:gap-3">
+      <Monogram className="h-8 w-8 shrink-0 sm:h-9 sm:w-9" tone={tone} />
+      <span className={`font-serif text-[1rem] leading-none min-[400px]:text-[1.08rem] tracking-[-0.01em] sm:text-[1.35rem] ${tone === "night" ? "text-night" : "text-ivory"}`}>
         <span className="hidden sm:inline">Joseph Fifamè </span>
         <span className="max-[374px]:hidden sm:hidden">Joseph </span>
         <span className="tracking-[0.04em]">DJOGBENOU</span>

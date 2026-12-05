@@ -44,7 +44,7 @@ export default async function NewsPage({ params, searchParams }: Props) {
 
       {featured && (
         <section className="border-t border-line">
-          <div className="shell py-16 md:py-20">
+          <div className="shell py-12 md:py-20">
             <p className="eyebrow mb-8">{t("featured")}</p>
             <Reveal>
               <NewsCard item={featured} size="lg" priority />
@@ -54,7 +54,7 @@ export default async function NewsPage({ params, searchParams }: Props) {
       )}
 
       <section className="border-t border-line">
-        <div className="shell py-16 md:py-20">
+        <div className="shell py-12 md:py-20">
           <nav aria-label={t("title")} className="-mx-1 flex gap-1 overflow-x-auto pb-2">
             {[null, ...NEWS_CATEGORIES].map((c) => {
               const active = c === category;
@@ -63,7 +63,7 @@ export default async function NewsPage({ params, searchParams }: Props) {
                   key={c ?? "all"}
                   href={href(1, c)}
                   aria-current={active ? "page" : undefined}
-                  className={`shrink-0 px-4 py-2 text-sm transition-colors ${active ? "bg-night text-ivory" : "text-muted hover:text-night"}`}
+                  className={`shrink-0 px-4 py-2.5 text-sm transition-colors ${active ? "bg-night text-ivory" : "text-muted hover:text-night"}`}
                 >
                   {c ? t(`categories.${c}`) : t("all")}
                 </Link>
@@ -74,7 +74,7 @@ export default async function NewsPage({ params, searchParams }: Props) {
           {list.length === 0 ? (
             <p className="mt-16 font-serif text-h3 text-muted">{t("empty")}</p>
           ) : (
-            <div className="mt-14 grid gap-x-10 gap-y-16 md:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-10 grid gap-x-10 gap-y-12 md:mt-14 md:gap-y-16 md:grid-cols-2 lg:grid-cols-3">
               {list.map((n, i) => (
                 <Reveal key={n.id} delay={(i % 3) * 0.06}>
                   <NewsCard item={n} size="md" />
@@ -84,7 +84,7 @@ export default async function NewsPage({ params, searchParams }: Props) {
           )}
 
           {pages > 1 && (
-            <nav aria-label="Pagination" className="mt-20 flex items-center justify-between border-t border-line pt-8 text-sm">
+            <nav aria-label="Pagination" className="mt-14 flex items-center justify-between md:mt-20 border-t border-line pt-8 text-sm">
               {page > 1 ? <Link href={href(page - 1, category)} rel="prev" className="link-arrow">← {t("previous")}</Link> : <span />}
               <span className="text-muted">{t("page", { page, total: pages })}</span>
               {page < pages ? <Link href={href(page + 1, category)} rel="next" className="link-arrow">{t("next")} →</Link> : <span />}
