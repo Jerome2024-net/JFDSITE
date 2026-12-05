@@ -13,9 +13,9 @@ import {
 import { PORTRAIT_IMAGE } from "@/lib/seed";
 import { JsonLd, pageMetadata, personJsonLd } from "@/lib/seo";
 import { NewsCard } from "@/components/site/NewsCard";
-import { BookCover } from "@/components/site/BookCover";
 import { Photo } from "@/components/site/Photo";
 import { Reveal } from "@/components/site/Reveal";
+import { IntellectualWork } from "@/components/site/IntellectualWork";
 
 export const revalidate = 300;
 
@@ -58,10 +58,10 @@ export default async function HomePage({
 
       {/* ── Ouverture ─────────────────────────────────────────── */}
       <section className="shell grid items-center gap-12 pb-20 pt-10 md:pt-16 lg:grid-cols-12 lg:gap-8 lg:pb-28">
-        <div className="order-2 lg:order-1 lg:col-span-7 lg:pr-8">
+        <div className="order-2 min-w-0 lg:order-1 lg:col-span-7 lg:pr-8">
           <Reveal>
             <p className="eyebrow">{t("eyebrow")}</p>
-            <h1 className="mt-6 font-serif text-display text-night">
+            <h1 className="mt-6 font-serif text-display text-night max-[374px]:text-[2.6rem]">
               Joseph <span className="italic">Fifamè</span>
               <br />
               <span className="tracking-[0.02em]">DJOGBENOU</span>
@@ -75,7 +75,7 @@ export default async function HomePage({
                 {t("ctaPrimary")}{" "}
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
-              <Link href="/actualites" className="link-arrow text-night">
+              <Link href="/publications" className="link-arrow text-night">
                 {t("ctaSecondary")}
               </Link>
             </div>
@@ -157,6 +157,9 @@ export default async function HomePage({
         </div>
       </section>
 
+      {/* ── Travaux et publications ─────────────────────────── */}
+      <IntellectualWork pubs={pubs} locale={locale} />
+
       {/* ── Actualités ───────────────────────────────────────── */}
       {lead && (
         <section className="border-t border-line">
@@ -182,42 +185,6 @@ export default async function HomePage({
                 ))}
               </div>
             </div>
-          </div>
-        </section>
-      )}
-
-      {/* ── Publications ─────────────────────────────────────── */}
-      {pubs.length > 0 && (
-        <section className="bg-night text-ivory">
-          <div className="shell grid gap-14 py-24 md:py-32 lg:grid-cols-12">
-            <div className="lg:col-span-4">
-              <h2 className="font-serif text-h1">{t("pubTitle")}</h2>
-              <p className="mt-6 max-w-sm text-ivory/75">{t("pubIntro")}</p>
-              <Link
-                href="/publications"
-                className="link-arrow mt-10 text-ivory"
-              >
-                {t("allPubs")}{" "}
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
-            </div>
-            <ul className="grid grid-cols-2 gap-x-6 gap-y-12 sm:grid-cols-3 lg:col-span-8">
-              {pubs.slice(0, 3).map((p) => (
-                <li key={p.id}>
-                  <Reveal>
-                    <BookCover
-                      title={tr(p, "title", locale)}
-                      year={p.year}
-                      cover={p.cover_url}
-                      dark
-                    />
-                    <p className="mt-4 text-xs uppercase tracking-[0.18em] text-gold">
-                      {[p.year, p.publisher].filter(Boolean).join(" · ")}
-                    </p>
-                  </Reveal>
-                </li>
-              ))}
-            </ul>
           </div>
         </section>
       )}

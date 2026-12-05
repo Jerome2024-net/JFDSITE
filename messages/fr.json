@@ -30,18 +30,22 @@
     "eyebrow": "Professeur · Juriste · Homme d'État",
     "tagline": "Un parcours au service du droit, du savoir et des institutions.",
     "ctaPrimary": "Découvrir son parcours",
-    "ctaSecondary": "Dernières actualités",
+    "ctaSecondary": "Ses publications",
     "presentationTitle": "Le droit comme vocation",
     "more": "En savoir plus",
     "newsTitle": "Actualités",
     "allNews": "Toutes les actualités",
     "pubTitle": "Publications",
     "pubIntro": "Ouvrages, contributions scientifiques et discours.",
-    "allPubs": "Découvrir les publications",
+    "allPubs": "Toutes les publications",
     "galleryTitle": "Galerie",
     "allGallery": "Voir la galerie",
     "portraitAlt": "Portrait de Joseph Fifamè Djogbénou",
-    "presentationEyebrow": "Présentation"
+    "presentationEyebrow": "Présentation",
+    "workEyebrow": "Travaux et publications",
+    "workTitle": "Une œuvre au service du droit",
+    "workIntro": "Professeur agrégé de droit privé et de sciences criminelles, Joseph Djogbénou consacre ses travaux au droit OHADA, aux voies d'exécution, à la procédure et à la théorie du droit. Ses ouvrages sont publiés notamment aux Éditions du CREDIJ.",
+    "latestBook": "Ouvrage récent"
   },
   "parcours": {
     "title": "Parcours",
@@ -76,13 +80,15 @@
   },
   "publications": {
     "title": "Publications",
-    "intro": "Une sélection d'ouvrages, de contributions scientifiques et de discours.",
+    "intro": "Ouvrages, codes commentés, contributions scientifiques et discours de Joseph Fifamè Djogbénou.",
     "ouvrage": "Ouvrages",
     "article": "Articles et contributions scientifiques",
     "discours": "Discours et conférences",
     "consult": "Consulter",
     "empty": "Publications à venir.",
-    "coverToProvide": "Couverture à fournir"
+    "coverToProvide": "Couverture à fournir",
+    "eyebrow": "Travaux et publications",
+    "domains": "Domaines de recherche"
   },
   "gallery": {
     "title": "Galerie",

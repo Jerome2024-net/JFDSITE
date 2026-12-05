@@ -50,7 +50,7 @@ export function Header() {
       <a href="#contenu" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:bg-night focus:px-4 focus:py-2 focus:text-ivory">
         {t("skip")}
       </a>
-      <div className="shell flex h-20 items-center justify-between gap-6">
+      <div className="shell flex h-20 items-center justify-between gap-3 sm:gap-6">
         <Link href="/" aria-label={t("home")} className="shrink-0">
           <Wordmark />
         </Link>
@@ -72,7 +72,7 @@ export function Header() {
           </ul>
         </nav>
 
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-2 sm:gap-4">
           <div className="flex items-center text-[0.78rem] font-medium tracking-[0.12em]" role="group" aria-label={t("language")}>
             <span aria-current="true" className="text-night">{locale.toUpperCase()}</span>
             <span className="mx-2 h-3 w-px bg-gold" aria-hidden="true" />
