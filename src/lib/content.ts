@@ -75,7 +75,7 @@ export async function getAllNewsSlugs(): Promise<{ slug: string; published_at: s
 
 export async function getPublications(): Promise<Publication[]> {
   return query(
-    seedPublications.filter((p) => p.status === "published"),
+    seedPublications.filter((p) => p.status === "published").sort((a, b) => a.sort - b.sort),
     (db) => db.from("publications").select("*").eq("status", "published").order("sort"),
   );
 }
