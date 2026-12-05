@@ -147,6 +147,17 @@
 .grid > * { min-width: 0; }
 h2, h3 { overflow-wrap: break-word; }
 
+/* Bouton d'achat d'un ouvrage */
+.btn-buy {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  border: 1px solid var(--color-night); padding: 0.6rem 1.1rem;
+  font-size: 0.85rem; font-weight: 500; letter-spacing: 0.02em; color: var(--color-night);
+  transition: background-color 0.4s, color 0.4s, gap 0.4s;
+}
+.btn-buy:hover { background: var(--color-night); color: var(--color-ivory); gap: 0.75rem; }
+.btn-buy--dark { border-color: var(--color-gold); color: var(--color-ivory); }
+.btn-buy--dark:hover { background: var(--color-gold); color: var(--color-night); }
+
 /* ── Animations ─────────────────────────────────────────────
    Le contenu n'est masqué que si JavaScript est actif (classe .js posée dans <head>).
    Tout est désactivé avec « réduire les animations ». */

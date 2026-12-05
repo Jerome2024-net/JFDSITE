@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getPublications, tr } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
+import { ArrowUpRight } from "lucide-react";
+import { BOOKSTORE_AUTHOR_URL } from "@/lib/seed";
 import { PUBLICATION_KINDS } from "@/lib/types";
 import { PageHeader } from "@/components/site/PageHeader";
 import { BookCover } from "@/components/site/BookCover";
@@ -40,6 +42,9 @@ export default async function PublicationsPage({ params }: { params: Promise<{ l
             <div className="mt-4">
               <DomainList locale={locale} />
             </div>
+            <a href={BOOKSTORE_AUTHOR_URL} target="_blank" rel="noopener noreferrer" className="link-arrow mt-8 text-sm text-night">
+              {t("bookstore")} ↗
+            </a>
           </div>
         </div>
       </section>
@@ -63,11 +68,18 @@ export default async function PublicationsPage({ params }: { params: Promise<{ l
                           <p className="mt-5 text-xs uppercase tracking-[0.18em] text-gold-ink">{[p.year, p.publisher].filter(Boolean).join(" · ")}</p>
                           <h3 className="mt-2 font-serif text-[1.4rem] leading-snug text-night">{tr(p, "title", locale)}</h3>
                           {tr(p, "description", locale) ? <p className="mt-2 text-[0.95rem] leading-relaxed text-muted">{tr(p, "description", locale)}</p> : null}
-                          {p.link_url ? (
-                            <a href={p.link_url} target="_blank" rel="noopener noreferrer" className="link-arrow mt-4 text-sm text-night">
-                              {t("consult")} ↗
-                            </a>
-                          ) : null}
+                          <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+                            {p.buy_url ? (
+                              <a href={p.buy_url} target="_blank" rel="noopener noreferrer" className="btn-buy">
+                                {t("buy")} <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                              </a>
+                            ) : null}
+                            {p.link_url && p.link_url !== p.buy_url ? (
+                              <a href={p.link_url} target="_blank" rel="noopener noreferrer" className="link-arrow text-sm text-night">
+                                {t("consult")} ↗
+                              </a>
+                            ) : null}
+                          </div>
                         </Reveal>
                       </li>
                     ))}

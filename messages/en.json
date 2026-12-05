@@ -88,7 +88,10 @@
     "empty": "Publications coming soon.",
     "coverToProvide": "Cover to be provided",
     "eyebrow": "Work and publications",
-    "domains": "Fields of research"
+    "domains": "Fields of research",
+    "buy": "Buy the book",
+    "buyShort": "Buy",
+    "bookstore": "His books at the bookseller LGDJ"
   },
   "gallery": {
     "title": "Gallery",

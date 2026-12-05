@@ -38,6 +38,8 @@ export type Publication = {
   description_en: string | null;
   cover_url: string | null;
   link_url: string | null;
+  /** Point de vente vérifié (libraire ou éditeur). */
+  buy_url: string | null;
   sort: number;
   status: Status;
 };

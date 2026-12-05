@@ -88,7 +88,10 @@
     "empty": "Publications à venir.",
     "coverToProvide": "Couverture à fournir",
     "eyebrow": "Travaux et publications",
-    "domains": "Domaines de recherche"
+    "domains": "Domaines de recherche",
+    "buy": "Acheter l'ouvrage",
+    "buyShort": "Acheter",
+    "bookstore": "Ses ouvrages en librairie (LGDJ)"
   },
   "gallery": {
     "title": "Galerie",

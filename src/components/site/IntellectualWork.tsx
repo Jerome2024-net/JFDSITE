@@ -1,5 +1,6 @@
 import { getTranslations } from "next-intl/server";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { BOOKSTORE_AUTHOR_URL } from "@/lib/seed";
 import { Link } from "@/i18n/navigation";
 import { tr } from "@/lib/content";
 import type { Publication } from "@/lib/types";
@@ -41,6 +42,7 @@ export function DomainList({ locale, dark = false }: { locale: string; dark?: bo
 /** Section d'accueil : travaux et publications mis en avant. */
 export async function IntellectualWork({ pubs, locale }: { pubs: Publication[]; locale: string }) {
   const t = await getTranslations("home");
+  const tp = await getTranslations("publications");
   const books = pubs.filter((p) => p.kind === "ouvrage");
   const withCover = books.filter((p) => p.cover_url);
   const [lead, ...others] = withCover.length ? withCover : books;
@@ -67,9 +69,14 @@ export async function IntellectualWork({ pubs, locale }: { pubs: Publication[]; 
             <div className="mt-10">
               <DomainList locale={locale} dark />
             </div>
-            <Link href="/publications" className="link-arrow mt-12 text-ivory">
-              {t("allPubs")} <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+            <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4">
+              <Link href="/publications" className="link-arrow text-ivory">
+                {t("allPubs")} <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <a href={BOOKSTORE_AUTHOR_URL} target="_blank" rel="noopener noreferrer" className="link-arrow text-ivory/80">
+                {tp("bookstore")} ↗
+              </a>
+            </div>
           </Reveal>
 
           <div className="lg:col-span-7">
@@ -82,6 +89,11 @@ export async function IntellectualWork({ pubs, locale }: { pubs: Publication[]; 
                 <h3 className="mt-3 font-serif text-[1.9rem] leading-tight">{tr(lead, "title", locale)}</h3>
                 <p className="mt-2 text-sm text-ivory/65">{[lead.publisher, lead.year].filter(Boolean).join(", ")}</p>
                 {tr(lead, "description", locale) ? <p className="mt-4 max-w-[48ch] text-[0.95rem] leading-relaxed text-ivory/75">{tr(lead, "description", locale)}</p> : null}
+                {lead.buy_url ? (
+                  <a href={lead.buy_url} target="_blank" rel="noopener noreferrer" className="btn-buy btn-buy--dark mt-6">
+                    {tp("buy")} <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                  </a>
+                ) : null}
               </div>
             </Reveal>
             {shelf.length > 0 && (
@@ -92,6 +104,11 @@ export async function IntellectualWork({ pubs, locale }: { pubs: Publication[]; 
                       <BookCover title={tr(p, "title", locale)} year={p.year} cover={p.cover_url} dark />
                       <p className="mt-3 text-[0.7rem] uppercase tracking-[0.16em] text-gold">{p.year}</p>
                       <p className="mt-1 line-clamp-3 font-serif text-[1.05rem] leading-snug text-ivory/90">{tr(p, "title", locale)}</p>
+                      {p.buy_url ? (
+                        <a href={p.buy_url} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex items-center gap-1 text-[0.8rem] text-gold transition-colors hover:text-ivory">
+                          {tp("buyShort")} <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                        </a>
+                      ) : null}
                     </Reveal>
                   </li>
                 ))}
